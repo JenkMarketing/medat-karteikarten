@@ -1,0 +1,8 @@
+node_modules/
+extracted_text.txt
+*.json
+!package.json
+*.pdf
+*.mjs
+package-lock.json
+.claude/
